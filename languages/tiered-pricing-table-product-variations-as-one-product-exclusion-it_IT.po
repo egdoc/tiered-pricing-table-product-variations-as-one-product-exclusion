@@ -1,0 +1,30 @@
+# Copyright (C) 2025 Egidio Docile
+# This file is distributed under the GPLv2.
+msgid ""
+msgstr ""
+"Project-Id-Version: Product variations as one product exclusions 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/"
+"tiered_pricing_table_product_variations_as_one_product_exclusion\n"
+"POT-Creation-Date: 2025-11-05T06:39:50+00:00\n"
+"PO-Revision-Date: 2025-11-05 16:41+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+"X-Domain: tiered-pricing-table-product-variations-as-one-product-exclusion\n"
+
+#. Description of the plugin
+#: tiered-pricing-table-product-variations-as-one-product-exclusion.php
+msgid ""
+"Allows creating per-product exceptions to the Tiered Pricing Table plugin "
+"\"consider product variations as one product\" option."
+msgstr ""
+"Consente di create eccezioni  per l'opzione \"considera le varianti come "
+"singolo prodotto\" del plugin Tiered Pricing Table."
+
+#: tiered-pricing-table-product-variations-as-one-product-exclusion.php:42
+msgid "Don't consider product variations as one product for this product"
+msgstr "Non considerare le varianti come singolo prodotto per questo prodotto"
